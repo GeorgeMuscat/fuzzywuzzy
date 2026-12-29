@@ -409,9 +409,9 @@ ropgadget==7.4 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:394ba571277a28a987116fa91c5336524f9a89e9b60a54ba97f2c34823bd0270 \
     --hash=sha256:5bc70eee0ffee45f683df57eaea3e0692bbea3f35200f3cf5a1cf28d7d61a774 \
     --hash=sha256:a40626a32cf867d06192ef24e16221b2b7ba82e2ec84ab5bfdfb0b017559342f
-rpyc==5.3.1 ; python_version >= "3.10" and python_version < "4.0" \
-    --hash=sha256:6e8153792ac221a80f420d2e0b241a10c6e43b105d325998b18a4e7af329f9ec \
-    --hash=sha256:f2233174879faf18ae266437d5a65511ce46c817cec4edc1344f036758cfbf52
+rpyc==6.0.0 ; python_version >= "3.10" and python_version < "4.0" \
+    --hash=sha256:a7e12b31f40978cbd6b74e0b713da389d4b2565cef612adcb0f4b41aeb188230 \
+    --hash=sha256:e86b5831378f794c623db46e8ade6fff766c56cf9dbe96886e614025b4647339
 six==1.16.0 ; python_version >= "3.10" and python_version < "4.0" \
     --hash=sha256:1e61c37477a1626458e36f7b1d82aa5c9b094fa4802892072e49de9c60c4c926 \
     --hash=sha256:8abb2f1d86890a2dfb989f9a77cfcfd3e47c2a354b01111771326f8aa26e0254
